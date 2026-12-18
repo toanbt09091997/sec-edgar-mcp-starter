@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "sec-edgar-monitor": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@apify/actors-mcp-server",
+        "--actors",
+        "toanbd_dev/sec-edgar-filings-insider-monitor"
+      ],
+      "env": {
+        "APIFY_TOKEN": "YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
