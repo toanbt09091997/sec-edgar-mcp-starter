@@ -7,7 +7,7 @@ import time
 import urllib.request
 
 HEADERS = {
-    "User-Agent": "SecEdgarMcpStarter/1.0 (https://github.com/toanbt09091997/sec-edgar-mcp-starter)",
+    "User-Agent": "SecEdgarMcpStarter/1.0 (contact@sec-edgar-starter.io)",
     "Accept": "application/json",
 }
 
